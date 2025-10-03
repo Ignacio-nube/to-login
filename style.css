@@ -1,0 +1,344 @@
+/* Reset y configuración base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Utilidades */
+.oculto {
+    display: none !important;
+}
+
+/* Pantalla de Login */
+.pantalla-login {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.contenedor-login {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.contenedor-login h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 24px;
+}
+
+.grupo-campo {
+    margin-bottom: 20px;
+}
+
+.grupo-campo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.grupo-campo input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.grupo-campo input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+.mensaje-error {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #ffe6e6;
+    color: #d00;
+    border-radius: 5px;
+    text-align: center;
+    display: none;
+}
+
+.mensaje-error.mostrar {
+    display: block;
+}
+
+/* Aplicación Principal */
+.aplicacion-principal {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.boton-cerrar-sesion {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    width: auto;
+    transition: background-color 0.3s;
+}
+
+.boton-cerrar-sesion:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: none;
+}
+
+/* Menú de Navegación */
+.menu-navegacion {
+    background: #34495e;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu-principal {
+    list-style: none;
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.item-menu {
+    position: relative;
+}
+
+.item-menu > a {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    font-weight: 500;
+}
+
+.item-menu > a:hover {
+    background-color: #2c3e50;
+}
+
+/* Submenús */
+.submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #2c3e50;
+    list-style: none;
+    min-width: 200px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.item-menu:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.submenu li a {
+    display: block;
+    padding: 12px 20px;
+    color: #ecf0f1;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    border-bottom: 1px solid #34495e;
+}
+
+.submenu li:last-child a {
+    border-bottom: none;
+}
+
+.submenu li a:hover {
+    background-color: #34495e;
+    padding-left: 25px;
+}
+
+/* Contenido Principal */
+.contenido-principal {
+    flex: 1;
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.area-principal {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    min-height: 400px;
+}
+
+.area-principal h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: 300;
+}
+
+.area-principal h3 {
+    color: #34495e;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+/* Formularios en el contenido */
+.formulario-contenido {
+    max-width: 600px;
+}
+
+.formulario-contenido .grupo-campo {
+    margin-bottom: 20px;
+}
+
+.formulario-contenido label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.formulario-contenido input,
+.formulario-contenido select,
+.formulario-contenido textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.formulario-contenido button {
+    background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+    width: auto;
+    padding: 10px 25px;
+    margin-top: 10px;
+}
+
+/* Tablas */
+.tabla-contenido {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabla-contenido th,
+.tabla-contenido td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-contenido th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.tabla-contenido tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Cards */
+.tarjeta-info {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    border-left: 4px solid #667eea;
+}
+
+.tarjeta-info h4 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .menu-principal {
+        flex-direction: column;
+    }
+    
+    .submenu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        background: #2c3e50;
+        display: none;
+    }
+    
+    .item-menu:hover .submenu {
+        display: block;
+    }
+    
+    .contenido-principal {
+        padding: 15px;
+    }
+    
+    .area-principal {
+        padding: 20px;
+    }
+    
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

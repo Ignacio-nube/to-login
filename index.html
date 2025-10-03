@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Administración - Negocio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Pantalla de Login -->
+    <div id="pantallaLogin" class="pantalla-login">
+        <div class="contenedor-login">
+            <h2>Iniciar Sesión</h2>
+            <form id="formularioLogin">
+                <div class="grupo-campo">
+                    <label for="nombreUsuario">Usuario:</label>
+                    <input type="text" id="nombreUsuario" name="nombreUsuario" required>
+                </div>
+                <div class="grupo-campo">
+                    <label for="contrasena">Contraseña:</label>
+                    <input type="password" id="contrasena" name="contrasena" required>
+                </div>
+                <button type="submit">Iniciar Sesión</button>
+                <div id="mensajeError" class="mensaje-error"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Aplicación Principal -->
+    <div id="aplicacionPrincipal" class="aplicacion-principal oculto">
+        <!-- Header -->
+        <header class="header">
+            <h1>Sistema de Administración</h1>
+            <button id="botonCerrarSesion" class="boton-cerrar-sesion">Cerrar Sesión</button>
+        </header>
+
+        <!-- Menú de Navegación -->
+        <nav class="menu-navegacion">
+            <ul class="menu-principal">
+                <li class="item-menu">
+                    <a href="#" data-menu="ventas">Ventas</a>
+                    <ul class="submenu">
+                        <li><a href="#" data-contenido="nueva-venta">Nueva Venta</a></li>
+                        <li><a href="#" data-contenido="historial-ventas">Historial</a></li>
+                    </ul>
+                </li>
+                <li class="item-menu">
+                    <a href="#" data-menu="stock">Stock</a>
+                    <ul class="submenu">
+                        <li><a href="#" data-contenido="productos">Productos</a></li>
+                        <li><a href="#" data-contenido="ingresar-producto">Ingresar Producto</a></li>
+                        <li><a href="#" data-contenido="reportes-stock">Reportes</a></li>
+                    </ul>
+                </li>
+                <li class="item-menu">
+                    <a href="#" data-menu="caja">Caja</a>
+                    <ul class="submenu">
+                        <li><a href="#" data-contenido="apertura-caja">Apertura</a></li>
+                        <li><a href="#" data-contenido="cierre-caja">Cierre</a></li>
+                        <li><a href="#" data-contenido="movimientos-caja">Movimientos</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Contenido Principal -->
+        <main class="contenido-principal">
+            <div id="areaPrincipal" class="area-principal">
+                <h2>Bienvenido al Sistema de Administración</h2>
+                <p>Selecciona una opción del menú para comenzar.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
